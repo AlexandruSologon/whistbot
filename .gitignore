@@ -1,0 +1,16 @@
+/build
+/card_env.cp312-win_amd64.pyd
+/ckpts
+/ckpts_v2
+/ckpts_v3
+/ckpts_v4
+/ckpt_iter100.pt
+/ckpt_iter25.pt
+/ckpt_iter50.pt
+/ckpt_iter75.pt
+/diag.py
+/quick_eval.py
+/train_log.csv
+/train_log_v2.csv
+/train_log_v3.csv
+/wbenv
